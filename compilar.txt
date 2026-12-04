@@ -1,0 +1,12 @@
+Comando de compilacao (na pasta do projeto):
+
+    gcc -Wall -o rotabr main.c grafo.c hash.c fila.c
+
+Execucao:
+
+    ./rotabr < testes/entrada1.txt
+
+No Windows (MinGW):
+
+    gcc -Wall -o rotabr.exe main.c grafo.c hash.c fila.c
+    rotabr.exe < testes\entrada1.txt

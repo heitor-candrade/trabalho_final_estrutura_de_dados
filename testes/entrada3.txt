@@ -1,0 +1,29 @@
+REGIOES
+CIDADE Alfa
+CIDADE Beta
+CIDADE Gama
+CIDADE Delta
+CIDADE Epsilon
+CIDADE Alfa
+ESTRADA Alfa Beta 10
+ESTRADA Beta Gama 20
+ESTRADA Alfa Gama 50
+ESTRADA Alfa Omega 5
+ESTRADA Omega Alfa 5
+ESTRADA Alfa Beta 99
+ESTRADA Delta Delta 3
+ROTA Alfa Gama
+ROTA Gama Alfa
+ROTA Alfa Alfa
+ROTA Alfa Delta
+ROTA Alfa Omega
+ALCANCE Delta
+ALCANCE Alfa
+VIZINHOS Epsilon
+VIZINHOS Beta
+HASH Omega
+HASH Gama
+TELEPORTE Alfa Beta
+REGIOES
+FIM
+ROTA Alfa Beta

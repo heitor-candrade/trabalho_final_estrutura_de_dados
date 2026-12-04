@@ -1,0 +1,35 @@
+> REGIOES
+0 regioes
+ERRO: cidade Alfa ja cadastrada
+ERRO: cidade Omega nao encontrada
+ERRO: cidade Omega nao encontrada
+ERRO: estrada Alfa Beta ja cadastrada
+ERRO: estrada de Delta para ela mesma
+> ROTA Alfa Gama
+Alfa -> Beta -> Gama (30 km)
+> ROTA Gama Alfa
+Gama -> Beta -> Alfa (30 km)
+> ROTA Alfa Alfa
+Alfa (0 km)
+> ROTA Alfa Delta
+SEM ROTA
+> ROTA Alfa Omega
+ERRO: cidade Omega nao encontrada
+> ALCANCE Delta
+
+> ALCANCE Alfa
+Beta Gama
+> VIZINHOS Epsilon
+> VIZINHOS Beta
+Alfa 10
+Gama 20
+> HASH Omega
+ERRO: cidade Omega nao encontrada
+> HASH Gama
+Gama -> posicao 16
+ERRO: comando invalido: TELEPORTE Alfa Beta
+> REGIOES
+3 regioes
+Regiao 1: Alfa Beta Gama
+Regiao 2: Delta
+Regiao 3: Epsilon

@@ -1,0 +1,43 @@
+> HASH Uberlandia
+Uberlandia -> posicao 36
+> HASH Contagem
+Contagem -> posicao 36
+> HASH Uberaba
+Uberaba -> posicao 33
+> HASH Araxa
+Araxa -> posicao 33
+> HASH Ituiutaba
+Ituiutaba -> posicao 21
+> HASH Tupaciguara
+Tupaciguara -> posicao 21
+> VIZINHOS Uberlandia
+Araguari 35
+Monte_Alegre_de_Minas 60
+Patrocinio 150
+Prata 80
+Tupaciguara 60
+Uberaba 105
+> VIZINHOS Belo_Horizonte
+Betim 30
+Contagem 20
+Sete_Lagoas 70
+> ROTA Uberlandia Araxa
+Uberlandia -> Uberaba -> Araxa (225 km)
+> ROTA Uberlandia Frutal
+Uberlandia -> Prata -> Frutal (165 km)
+> ROTA Uberaba Patos_de_Minas
+Uberaba -> Araxa -> Patrocinio -> Patos_de_Minas (305 km)
+> ROTA Catalao Ituiutaba
+Catalao -> Araguari -> Uberlandia -> Monte_Alegre_de_Minas -> Ituiutaba (245 km)
+> ROTA Sete_Lagoas Betim
+Sete_Lagoas -> Belo_Horizonte -> Betim (100 km)
+> ROTA Uberlandia Belo_Horizonte
+SEM ROTA
+> ALCANCE Patos_de_Minas
+Araguari Araxa Catalao Frutal Ituiutaba Monte_Alegre_de_Minas Patrocinio Prata Sacramento Tupaciguara Uberaba Uberlandia
+> ALCANCE Betim
+Belo_Horizonte Contagem Sete_Lagoas
+> REGIOES
+2 regioes
+Regiao 1: Araguari Araxa Catalao Frutal Ituiutaba Monte_Alegre_de_Minas Patos_de_Minas Patrocinio Prata Sacramento Tupaciguara Uberaba Uberlandia
+Regiao 2: Belo_Horizonte Betim Contagem Sete_Lagoas

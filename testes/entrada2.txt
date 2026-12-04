@@ -1,0 +1,55 @@
+CIDADE Uberlandia
+CIDADE Araguari
+CIDADE Uberaba
+CIDADE Monte_Alegre_de_Minas
+CIDADE Ituiutaba
+CIDADE Tupaciguara
+CIDADE Prata
+CIDADE Frutal
+CIDADE Araxa
+CIDADE Sacramento
+CIDADE Patrocinio
+CIDADE Patos_de_Minas
+CIDADE Catalao
+CIDADE Belo_Horizonte
+CIDADE Contagem
+CIDADE Betim
+CIDADE Sete_Lagoas
+ESTRADA Uberlandia Araguari 35
+ESTRADA Uberlandia Uberaba 105
+ESTRADA Uberlandia Monte_Alegre_de_Minas 60
+ESTRADA Uberlandia Tupaciguara 60
+ESTRADA Uberlandia Prata 80
+ESTRADA Uberlandia Patrocinio 150
+ESTRADA Monte_Alegre_de_Minas Ituiutaba 75
+ESTRADA Tupaciguara Ituiutaba 100
+ESTRADA Prata Frutal 85
+ESTRADA Uberaba Frutal 135
+ESTRADA Uberaba Araxa 120
+ESTRADA Uberaba Sacramento 75
+ESTRADA Sacramento Araxa 70
+ESTRADA Araxa Patrocinio 110
+ESTRADA Patrocinio Patos_de_Minas 75
+ESTRADA Araguari Catalao 75
+ESTRADA Belo_Horizonte Contagem 20
+ESTRADA Contagem Betim 15
+ESTRADA Belo_Horizonte Betim 30
+ESTRADA Belo_Horizonte Sete_Lagoas 70
+HASH Uberlandia
+HASH Contagem
+HASH Uberaba
+HASH Araxa
+HASH Ituiutaba
+HASH Tupaciguara
+VIZINHOS Uberlandia
+VIZINHOS Belo_Horizonte
+ROTA Uberlandia Araxa
+ROTA Uberlandia Frutal
+ROTA Uberaba Patos_de_Minas
+ROTA Catalao Ituiutaba
+ROTA Sete_Lagoas Betim
+ROTA Uberlandia Belo_Horizonte
+ALCANCE Patos_de_Minas
+ALCANCE Betim
+REGIOES
+FIM
